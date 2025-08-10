@@ -1,0 +1,16 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Model files (optional, include only if you want to exclude)
+*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
